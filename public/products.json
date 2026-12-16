@@ -1,6 +1,6 @@
 {
   "total_count": 75,
-  "time": 473,
+  "time": 34,
   "next_cursor": "b9bbbceb977b913840e604c56432e46b4d910fd1b1ed497fe87f0107e78b8e8c1d4cae106811677f1689ec1d40f4c73e",
   "resources": [
     {
@@ -965,14 +965,14 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-16T05:26:01Z",
-    "last_updated_human": "2026-12-16 05:26:01 UTC",
+    "last_updated": "2026-12-16T20:38:25Z",
+    "last_updated_human": "2026-12-16 20:38:25 UTC",
     "total_products": 30,
     "source": "Cloudinary API",
     "update_type": "scheduled",
-    "update_id": "d49b84d03e907f1b",
-    "git_commit": "5529ee4",
-    "workflow_run": "49726380879-1",
-    "generated_at": "1797398761"
+    "update_id": "a44b0b515c31811a",
+    "git_commit": "1000579",
+    "workflow_run": "49899283373-1",
+    "generated_at": "1797453505"
   }
 }
